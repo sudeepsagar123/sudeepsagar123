@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="187" viewBox="0 0 900 187" role="img" font-family="Segoe UI,Arial,sans-serif">
+<title>Contribution trophies</title>
+<rect x="0" y="0" width="900" height="187" rx="14" fill="#0d1117"/>
+<text x="450" y="28" fill="#a3b1c2" font-size="16" font-weight="500" text-anchor="middle">Contribution records for the year ending 17 Dec 2026</text>
+<g transform="translate(114 75)" fill="#ffce64">
+<circle r="32" opacity=".10"/>
+<path d="M-12 -13H-21Q-21 0 -10 1M12 -13H21Q21 0 10 1M0 7V16M-8 17H8" fill="none" stroke="#ffce64" stroke-width="3" stroke-linecap="round"/>
+<path d="M-14 -18H14Q14 8 0 9Q-14 8 -14 -18Z"/>
+<path d="M0 -14L2 -9L8 -9L3 -5L5 1L0 -3L-5 1L-3 -5L-8 -9L-2 -9Z" fill="#111927"/></g>
+<text x="114" y="137" fill="#e6edf3" font-size="25" font-weight="700" text-anchor="middle">8 days</text>
+<text x="114" y="163" fill="#a3b1c2" font-size="17" font-weight="500" text-anchor="middle">Longest streak</text>
+<rect x="226" y="52" width="1" height="115" rx="0" fill="#263346"/>
+<g transform="translate(338 75)" fill="#58a6ff">
+<circle r="32" opacity=".10"/>
+<path d="M-12 -13H-21Q-21 0 -10 1M12 -13H21Q21 0 10 1M0 7V16M-8 17H8" fill="none" stroke="#58a6ff" stroke-width="3" stroke-linecap="round"/>
+<path d="M-14 -18H14Q14 8 0 9Q-14 8 -14 -18Z"/>
+<path d="M0 -14L2 -9L8 -9L3 -5L5 1L0 -3L-5 1L-3 -5L-8 -9L-2 -9Z" fill="#111927"/></g>
+<text x="338" y="137" fill="#e6edf3" font-size="25" font-weight="700" text-anchor="middle">13</text>
+<text x="338" y="163" fill="#a3b1c2" font-size="17" font-weight="500" text-anchor="middle">Best day</text>
+<rect x="450" y="52" width="1" height="115" rx="0" fill="#263346"/>
+<g transform="translate(562 75)" fill="#b69afa">
+<circle r="32" opacity=".10"/>
+<path d="M-12 -13H-21Q-21 0 -10 1M12 -13H21Q21 0 10 1M0 7V16M-8 17H8" fill="none" stroke="#b69afa" stroke-width="3" stroke-linecap="round"/>
+<path d="M-14 -18H14Q14 8 0 9Q-14 8 -14 -18Z"/>
+<path d="M0 -14L2 -9L8 -9L3 -5L5 1L0 -3L-5 1L-3 -5L-8 -9L-2 -9Z" fill="#111927"/></g>
+<text x="562" y="137" fill="#e6edf3" font-size="25" font-weight="700" text-anchor="middle">18</text>
+<text x="562" y="163" fill="#a3b1c2" font-size="17" font-weight="500" text-anchor="middle">Best week</text>
+<rect x="674" y="52" width="1" height="115" rx="0" fill="#263346"/>
+<g transform="translate(786 75)" fill="#54dba1">
+<circle r="32" opacity=".10"/>
+<path d="M-12 -13H-21Q-21 0 -10 1M12 -13H21Q21 0 10 1M0 7V16M-8 17H8" fill="none" stroke="#54dba1" stroke-width="3" stroke-linecap="round"/>
+<path d="M-14 -18H14Q14 8 0 9Q-14 8 -14 -18Z"/>
+<path d="M0 -14L2 -9L8 -9L3 -5L5 1L0 -3L-5 1L-3 -5L-8 -9L-2 -9Z" fill="#111927"/></g>
+<text x="786" y="137" fill="#e6edf3" font-size="25" font-weight="700" text-anchor="middle">34</text>
+<text x="786" y="163" fill="#a3b1c2" font-size="17" font-weight="500" text-anchor="middle">Best month</text>
+</svg>

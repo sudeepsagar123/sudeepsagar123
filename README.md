@@ -171,12 +171,12 @@ AI desktop assistant with Universal App Scanner
 ## GitHub Statistics
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats-sigma-five.vercel.app/api?username=sudeepsagar123&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=E6EDF3&ring_color=58A6FF&v=2" alt="GitHub Stats" />
+  <img width="49%" src="./assets/stats.svg" alt="GitHub Stats" />
   <img width="49%" src="https://streak-stats.demolab.com/?user=sudeepsagar123&theme=github-dark-blue&hide_border=true&background=0D1117&ring=58A6FF&fire=F78166&currStreakLabel=E6EDF3&sideLabels=E6EDF3&dates=8B949E" alt="GitHub Streak" />
 </p>
 
 <p align="center">
-  <img width="40%" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=sudeepsagar123&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=E6EDF3&langs_count=8&v=2" alt="Top Languages" />
+  <img width="100%" src="./assets/languages.svg" alt="Top Languages by primary repository language" />
 </p>
 
 ---
@@ -184,7 +184,7 @@ AI desktop assistant with Universal App Scanner
 ## Trophies
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=sudeepsagar123&theme=algolia&no-frame=true&no-bg=true&column=7&margin-w=10&margin-h=10&v=2" alt="GitHub Trophies" />
+  <img width="100%" src="./assets/trophies.svg" alt="GitHub Trophies showing contribution records" />
 </p>
 
 ---
@@ -192,17 +192,15 @@ AI desktop assistant with Universal App Scanner
 ## Contribution Graph
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/sudeepsagar123/sudeepsagar123/output/github-snake-dark.svg" alt="Snake animation" />
+  <img width="100%" src="./assets/snake.svg" alt="Snake animation across the GitHub contribution calendar" />
 </p>
-
-<!-- NOTE: If the snake doesn't appear, go to Actions tab → Generate Snake → Run workflow -->
 
 ---
 
 ## Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sudeepsagar123&theme=github-compact&hide_border=true&bg_color=0D1117&color=58A6FF&line=58A6FF&point=F78166&area=true&area_color=58A6FF" alt="Activity Graph" />
+  <img width="100%" src="./assets/activity.svg" alt="Activity Graph showing monthly contributions" />
 </p>
 
 ---

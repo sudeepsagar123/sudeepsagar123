@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" role="img" font-family="Segoe UI,Arial,sans-serif">
+<title>GitHub Stats</title>
+<rect x="0" y="0" width="495" height="195" rx="14" fill="#0d1117"/>
+<text x="24" y="33" fill="#58a6ff" font-size="21" font-weight="700" text-anchor="start">GitHub Stats</text>
+<text x="470" y="32" fill="#a3b1c2" font-size="14" font-weight="500" text-anchor="end">17 Dec 2026</text>
+<rect x="25" y="61" width="8" height="8" rx="2" fill="#58a6ff"/>
+<text x="45" y="71" fill="#e6edf3" font-size="17" font-weight="500" text-anchor="start">Public repositories</text>
+<text x="470" y="71" fill="#e6edf3" font-size="19" font-weight="700" text-anchor="end">13</text>
+<rect x="25" y="94" width="8" height="8" rx="2" fill="#58a6ff"/>
+<text x="45" y="104" fill="#e6edf3" font-size="17" font-weight="500" text-anchor="start">Forks received</text>
+<text x="470" y="104" fill="#e6edf3" font-size="19" font-weight="700" text-anchor="end">1</text>
+<rect x="25" y="127" width="8" height="8" rx="2" fill="#58a6ff"/>
+<text x="45" y="137" fill="#e6edf3" font-size="17" font-weight="500" text-anchor="start">Contributions this past year</text>
+<text x="470" y="137" fill="#e6edf3" font-size="19" font-weight="700" text-anchor="end">87</text>
+<rect x="25" y="160" width="8" height="8" rx="2" fill="#58a6ff"/>
+<text x="45" y="170" fill="#e6edf3" font-size="17" font-weight="500" text-anchor="start">Active days this past year</text>
+<text x="470" y="170" fill="#e6edf3" font-size="19" font-weight="700" text-anchor="end">26</text>
+</svg>

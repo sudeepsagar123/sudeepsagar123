@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="276" viewBox="0 0 900 276" role="img" font-family="Segoe UI,Arial,sans-serif">
+<title>Monthly GitHub contributions</title>
+<rect x="0" y="0" width="900" height="276" rx="14" fill="#0d1117"/>
+<text x="26" y="37" fill="#58a6ff" font-size="22" font-weight="700" text-anchor="start">Monthly contributions</text>
+<text x="874" y="36" fill="#a3b1c2" font-size="16" font-weight="500" text-anchor="end">Jan 2026 – 17 Dec 2026</text>
+<defs><linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#58a6ff" stop-opacity=".36"/><stop offset="1" stop-color="#58a6ff" stop-opacity=".03"/></linearGradient></defs>
+<text x="39" y="229" fill="#a3b1c2" font-size="14" font-weight="500" text-anchor="end">0</text>
+<rect x="53" y="224" width="813" height="1" rx="0" fill="#263346"/>
+<text x="39" y="192" fill="#a3b1c2" font-size="14" font-weight="500" text-anchor="end">10</text>
+<rect x="53" y="187" width="813" height="1" rx="0" fill="#263346"/>
+<text x="39" y="155" fill="#a3b1c2" font-size="14" font-weight="500" text-anchor="end">20</text>
+<rect x="53" y="150" width="813" height="1" rx="0" fill="#263346"/>
+<text x="39" y="118" fill="#a3b1c2" font-size="14" font-weight="500" text-anchor="end">30</text>
+<rect x="53" y="113" width="813" height="1" rx="0" fill="#263346"/>
+<text x="39" y="81" fill="#a3b1c2" font-size="14" font-weight="500" text-anchor="end">40</text>
+<rect x="53" y="76" width="813" height="1" rx="0" fill="#263346"/>
+<path d="M59 209 L132 224 L205 202 L278 132 L351 224 L424 209 L497 194 L570 98 L643 224 L716 202 L789 224 L862 224 L862 224 H59 Z" fill="url(#area)"/>
+<path d="M59 209 L132 224 L205 202 L278 132 L351 224 L424 209 L497 194 L570 98 L643 224 L716 202 L789 224 L862 224" fill="none" stroke="#58a6ff" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="59" cy="209" r="4.5" fill="#ff906d"/>
+<text x="59" y="196" fill="#e6edf3" font-size="16" font-weight="700" text-anchor="middle">4</text>
+<text x="59" y="254" fill="#a3b1c2" font-size="16" font-weight="500" text-anchor="middle">Jan</text>
+<circle cx="132" cy="224" r="4.5" fill="#ff906d"/>
+<text x="132" y="254" fill="#a3b1c2" font-size="16" font-weight="500" text-anchor="middle">Feb</text>
+<circle cx="205" cy="202" r="4.5" fill="#ff906d"/>
+<text x="205" y="189" fill="#e6edf3" font-size="16" font-weight="700" text-anchor="middle">6</text>
+<text x="205" y="254" fill="#a3b1c2" font-size="16" font-weight="500" text-anchor="middle">Mar</text>
+<circle cx="278" cy="132" r="4.5" fill="#ff906d"/>
+<text x="278" y="119" fill="#e6edf3" font-size="16" font-weight="700" text-anchor="middle">25</text>
+<text x="278" y="254" fill="#a3b1c2" font-size="16" font-weight="500" text-anchor="middle">Apr</text>
+<circle cx="351" cy="224" r="4.5" fill="#ff906d"/>
+<text x="351" y="254" fill="#a3b1c2" font-size="16" font-weight="500" text-anchor="middle">May</text>
+<circle cx="424" cy="209" r="4.5" fill="#ff906d"/>
+<text x="424" y="196" fill="#e6edf3" font-size="16" font-weight="700" text-anchor="middle">4</text>
+<text x="424" y="254" fill="#a3b1c2" font-size="16" font-weight="500" text-anchor="middle">Jun</text>
+<circle cx="497" cy="194" r="4.5" fill="#ff906d"/>
+<text x="497" y="181" fill="#e6edf3" font-size="16" font-weight="700" text-anchor="middle">8</text>
+<text x="497" y="254" fill="#a3b1c2" font-size="16" font-weight="500" text-anchor="middle">Jul</text>
+<circle cx="570" cy="98" r="4.5" fill="#ff906d"/>
+<text x="570" y="85" fill="#e6edf3" font-size="16" font-weight="700" text-anchor="middle">34</text>
+<text x="570" y="254" fill="#a3b1c2" font-size="16" font-weight="500" text-anchor="middle">Aug</text>
+<circle cx="643" cy="224" r="4.5" fill="#ff906d"/>
+<text x="643" y="254" fill="#a3b1c2" font-size="16" font-weight="500" text-anchor="middle">Sep</text>
+<circle cx="716" cy="202" r="4.5" fill="#ff906d"/>
+<text x="716" y="189" fill="#e6edf3" font-size="16" font-weight="700" text-anchor="middle">6</text>
+<text x="716" y="254" fill="#a3b1c2" font-size="16" font-weight="500" text-anchor="middle">Oct</text>
+<circle cx="789" cy="224" r="4.5" fill="#ff906d"/>
+<text x="789" y="254" fill="#a3b1c2" font-size="16" font-weight="500" text-anchor="middle">Nov</text>
+<circle cx="862" cy="224" r="4.5" fill="#ff906d"/>
+<text x="862" y="254" fill="#a3b1c2" font-size="16" font-weight="500" text-anchor="middle">Dec</text>
+</svg>
