@@ -80,7 +80,8 @@ def stats(repos, counts, end):
 
 
 def languages(repos):
-    dist = Counter(r['language'] for r in repos if r['language'])
+    # The profile renderer itself should not count as a Python project.
+    dist = Counter(r['language'] for r in repos if r['language'] and r['name'] != USER)
     total = dist.total()
     if not total:
         raise ValueError('No primary languages reported')
